@@ -17,9 +17,9 @@
 
 ### Sobre mim
 
-Desenvolvedor Frontend com experiência em construção de plataformas web, integração com APIs REST e atuação ponta a ponta no ciclo de desenvolvimento — do design no Figma até o deploy em produção.
+Desenvolvedor com experiência em construção de plataformas web, integração com APIs REST e atuação ponta a ponta no ciclo de desenvolvimento — do design no Figma até o deploy em produção.
 
-Atualmente em uma fintech, onde fui o único responsável pelo **frontend do Open Finance**, produto regulado pelo Banco Central, desenvolvido do zero e lançado para usuários alfas.
+Atualmente em uma fintech, onde fui o único responsável pelo **frontend do Open Finance**, produto regulado pelo Banco Central, desenvolvido do zero e hoje em produção para todos os usuários da plataforma.
 
 Cursando **Análise e Desenvolvimento de Sistemas na FATEC São Paulo** e expandindo ativamente para o desenvolvimento Full Stack.
 
@@ -52,6 +52,7 @@ Cursando **Análise e Desenvolvimento de Sistemas na FATEC São Paulo** e expand
 **DevOps & Ferramentas**
 
 ![CircleCI](https://img.shields.io/badge/CircleCI-343434?style=flat-square&logo=circleci&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
@@ -67,7 +68,12 @@ Cursando **Análise e Desenvolvimento de Sistemas na FATEC São Paulo** e expand
 
 ---
 
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=yMenezes&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yMenezes&layout=compact&langs_count=7&theme=dark"/>
-</p>
+### Projetos
+
+**[informationfields.org](https://informationfields.org)**
+Site institucional científico sobre a teoria de Information Fields. Fui responsável por analisar e corrigir o código HTML, ajustar responsividade para mobile e tablet e adequar a UI para legibilidade e consistência visual. Tomei as decisões de infraestrutura de forma autônoma, priorizando performance, SEO, custo zero e baixa necessidade de manutenção — escolhas pensadas para que o site funcione de forma estável a longo prazo, exigindo intervenção apenas em atualizações de conteúdo. Hospedagem no Cloudflare Pages com deploy automático via GitHub, configuração de domínio GoDaddy, SSL, URLs limpas, integração de formulário via Web3Forms e indexação via Google Search Console.
+
+**[intuicao.org](https://intuicao.org)**
+Site institucional sobre a ciência e prática da intuição. Desenvolvido com o mesmo escopo técnico do informationfields.org — correção de código, responsividade, UI e infraestrutura completa com deploy automático via Cloudflare Pages + GitHub, com decisões voltadas para performance, SEO, custo zero e estabilidade a longo prazo sem necessidade de manutenções recorrentes.
+
+---
