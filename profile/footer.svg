@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Valeu pela visita">
+<title>Valeu pela visita</title>
+
+<defs><linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#2563eb" stop-opacity="0"/><stop offset=".3" stop-color="#60a5fa"/><stop offset=".7" stop-color="#2dd4bf"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>
+<radialGradient id="spot" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+<text x="600" y="40" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#4ade80">rafael@github</tspan><tspan fill="#7c879c">:~$ </tspan><tspan fill="#e6ebf5">git push origin main</tspan></text>
+<text x="600" y="66" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" xml:space="preserve"><tspan fill="#4ade80">✓</tspan><tspan fill="#7c879c">  deploy concluído · </tspan><tspan fill="#e6ebf5">valeu pela visita</tspan></text>
+<rect x="100" y="92" width="1000" height="2" rx="1" fill="url(#line)"/>
+<ellipse cx="100" cy="93" rx="60" ry="3" fill="url(#spot)"><animate attributeName="cx" values="100;1100;100" dur="7s" repeatCount="indefinite"/></ellipse>
+
+</svg>
