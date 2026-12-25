@@ -741,6 +741,7 @@
 <polygon points="772.5,299.2 766.0,303.1 766.0,296.7 772.5,292.8" fill="#0d2b46"/>
 <polygon points="763.0,291.0 772.5,292.8 766.0,296.7 756.5,294.9" fill="#123a5e"><title>2026-12-24: 1</title></polygon>
 <polygon points="731.8,305.9 741.3,307.6 734.8,311.5 725.3,309.8" fill="#1a2333"><title>2026-12-19: 0</title></polygon>
+<polygon points="754.0,302.9 763.5,304.6 757.0,308.5 747.5,306.8" fill="#1a2333"><title>2026-12-25: 0</title></polygon>
 <text x="73.9" y="208.7" font-family="'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#7c879c" text-anchor="middle" >jan</text>
 <text x="126.7" y="218.3" font-family="'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#7c879c" text-anchor="middle" >fev</text>
 <text x="179.5" y="227.9" font-family="'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#7c879c" text-anchor="middle" >mar</text>
